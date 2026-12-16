@@ -1,2 +1,2 @@
 # Stock-Trading-Platform
-A Jva-based Stock Trading Platform using OOP concepts.
+A Java-based Stock Trading Platform using OOP concepts.
